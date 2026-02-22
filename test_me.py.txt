@@ -1,0 +1,7 @@
+import requests
+
+# This sends a "Job" to your FastAPI server
+payload = {"query": "Give me the info for input_videos/sample.mp4 and then cut it from 0 to 5 seconds"}
+response = requests.post("http://127.0.0.1:8000/edit", json=payload)
+
+print(response.json())
